@@ -1,0 +1,17 @@
+:root {
+  font-family: Inter, sans-serif;
+}
+
+.main {
+  padding: 24px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+pre {
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
