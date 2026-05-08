@@ -1,0 +1,20 @@
+{
+  "name": "qlivik-platform",
+  "private": true,
+  "version": "0.2.0",
+  "workspaces": [
+    "apps/*",
+    "services/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n API,BIZ,CUST,ADMIN \"npm --workspace @qlivik/api run dev\" \"npm --workspace @qlivik/business-dashboard run dev\" \"npm --workspace @qlivik/customer-platform run dev\" \"npm --workspace @qlivik/super-admin run dev\"",
+    "dev:api": "npm --workspace @qlivik/api run dev",
+    "dev:business": "npm --workspace @qlivik/business-dashboard run dev",
+    "dev:customer": "npm --workspace @qlivik/customer-platform run dev",
+    "dev:admin": "npm --workspace @qlivik/super-admin run dev",
+    "build": "npm run -ws build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}
